@@ -1,0 +1,10 @@
+LAST STOP · AI-generated English voices
+
+Speech synthesized locally with Kokoro v1.0 by hexgrad.
+Model and voice profiles: https://huggingface.co/hexgrad/Kokoro-82M
+ONNX conversion: https://github.com/thewh1teagle/kokoro-onnx
+Model license: Apache License, Version 2.0
+https://www.apache.org/licenses/LICENSE-2.0
+
+This release contains rendered dialogue only. The model and voice profiles
+are not distributed with the game.

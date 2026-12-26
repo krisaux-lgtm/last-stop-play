@@ -37,3 +37,7 @@ Die Kenney-Dateien stammen aus dem [öffentlichen Spiegel von CC0 Sounds](https:
 ## Etappe 3 · Spannung und Todessequenz
 
 Etappe 3 nutzt die bereits dokumentierten Sohlenaufnahmen (`foot-floor.m4a`), Fahrzeugmechanik (`door-catch.m4a`), Wischer und Regen. Sitzknarzen, wortloses Flüstern, Glasklopfen, Angriffseffekt und tiefe Klangfläche entstehen lokal im Audiocode. Die Stoff-, Atem- und Brummtexturen aus Etappe 2 werden wiederverwendet. Es kommen keine externen Audiodateien hinzu.
+
+## Locally synthesized voices
+
+The English dialogue clips under `public/assets/voices/` were synthesized locally with Kokoro v1.0 by hexgrad; no human voice recordings are included. Model and voice-profile attribution and the Apache 2.0 license are documented in the [voice notice](../assets/voices/NOTICE.txt). The game distributes only the rendered dialogue clips, not the model or voice profiles.
