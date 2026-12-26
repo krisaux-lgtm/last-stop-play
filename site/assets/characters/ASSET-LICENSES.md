@@ -33,3 +33,9 @@ The named in-game aliases in this table are separate loads of existing licensed 
 ## Further asset alternatives
 
 If the close-up review rejects these as too game-like, do not substitute a primitive or unlicensed placeholder. The next viable options are a bespoke human scan/character sculpt with commercial rights and a production facial/body rig, or a separately reviewed commercial character pack. Obtain a written quote/license review before purchase; no paid option has been selected or installed in this milestone.
+
+## Northside child v0.7.2
+
+`northside-boy-v072.glb` is original LAST STOP Studio geometry, rig, clothing, accessories and motion generated with Blender from `blender/scripts/create_v072_child.py`. No Rocketbox adult mesh or rig is incorporated in this asset. The previous asset and its license record are retained.
+
+The shipped Northside v0.7.2 asset is `northside-boy-mpfb-v072.glb`, generated in Blender using MPFB 2.0.18 with the explicit child target at 88% and young target at 12%. The body mesh, fitting targets, rig and selected MakeHuman system assets (young caucasian male skin, casual suit 05, shoes 04, short hair 02, high-poly eyes with brownlight texture, eyebrow 001, eyelashes 01) are CC0. Sources: [MPFB](https://extensions.blender.org/add-ons/mpfb/) and [MakeHuman system assets](https://www.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html). The age-specific model, custom satchel, animations and material choices were authored for LAST STOP. The earlier original sculpt remains a local visual study in `blender/visual-reference`.
